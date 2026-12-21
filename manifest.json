@@ -1,0 +1,9 @@
+{
+    "display_name": "Group Chat Character Lorebooks",
+    "loading_order": 50,
+    "js": "index.js",
+    "author": "cepunkt",
+    "version": "0.1.0",
+    "homePage": "https://github.com/cepunkt/sillytavern-groupchat-lorebooks",
+    "auto_update": false
+}
